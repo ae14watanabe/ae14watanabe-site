@@ -3,7 +3,12 @@ import Image from "next/image";
 // NOTE: 公開してよい情報のみで構成（社内・未公開プロダクトの情報は含めない）。
 const career = [
   {
-    period: "2026.04 – 現在",
+    period: "2026.12 – 現在",
+    role: "プロダクトエンジニア",
+    org: "株式会社Leaner Technologies",
+  },
+  {
+    period: "2026.04 – 2026.11",
     role: "Web / AI シニアエンジニア",
     org: "GMOペパボ株式会社 ロリポップ・ムームードメイン事業部",
     detail:
@@ -68,7 +73,7 @@ export default function Home() {
               WATANABE Ryuji
             </p>
             <p className="mt-5 text-base leading-7 text-zinc-700 dark:text-zinc-300">
-              Web/AI Engineer @ GMO Pepabo, Inc.
+              Product Engineer @ Leaner Technologies Inc.
               <br />
               Ph.D. in Information Engineering.
             </p>
